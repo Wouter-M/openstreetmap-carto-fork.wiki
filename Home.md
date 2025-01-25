@@ -1,6 +1,22 @@
 This is a fork of the [openstreetmap-carto](https://github.com/gravitystorm/openstreetmap-carto) project, which is the de facto standard map used for displaying OpenStreetMap data. I have some personal peeves with that project (mostly about some things not being rendered, which leave 'holes' in the map). That's why I created this fork.
 
 ## Changes from Carto
+### Style changes
+#### Buildings and house numbers
+At lower zoom levels, I have decided to not render the building borders and house numbers. This gives the map at these zoom levels a less busy and more serene look. 
+carto | fork
+:----:|:----:|
+![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/buildings-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/buildings-fork.png)
+![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/housenrs-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/housenrs-fork.png)
+
+#### Pedestrian roads and areas
+Similarly to builings, I have decided to remove the borders around pedestrian areas and roads. I found the border color on pedestrian roads and areas to be to dark. 
+carto | fork
+:----:|:----:|
+![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/pedestrian-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/pedestrian-fork.png)
+
+
+
 ### Added things which were missing
 #### Shrubbery
 I have added rendering for the `natural=shrubbery` tag.
@@ -26,4 +42,3 @@ A neighbourhood in a city I often update in OpenStreetMap looked like a graveyar
 carto | fork
 :----:|:----:|
 ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/stolperstein-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/stolperstein-fork.png)
-### Style changes
