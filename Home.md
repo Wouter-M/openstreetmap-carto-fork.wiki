@@ -2,6 +2,24 @@ This is a fork of the [openstreetmap-carto](https://github.com/gravitystorm/open
 
 ## Changes from Carto
 ### Added things which were missing
+#### Shrubbery
+I have added rendering for the `natural=shrubbery` tag.
+carto | fork
+:----:|:----:|
+![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/shrubbery2-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/shrubbery2-fork.png)
+
+#### Planters
+Also added rendering for `man_made=planter`. The rendering is similar to `landuse=flowerbed`, but with a border around it.
+carto | fork
+:----:|:----:|
+![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/planter-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/planter-fork.png)
+
+#### Busways
+It is unfortunate that `highway=busway` is still not rendered in Carto. Admittedly, it is difficult to find a good rendering, but something is better than nothing. I have decided to render them as service roads with a dashed blue line in it. It's the same color blue that is used for the bus_stop nodes.
+carto | fork
+:----:|:----:|
+![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/busway-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/busway-fork.png)
+
 ### Changes to what and at what zoom things are rendered
 #### No rendering of stolperstein at lower zooms (z<19)
 A neighbourhood in a city I often update in OpenStreetMap looked like a graveyard, so I've removed rendering of stolpersteins at zooms lower than 19.
