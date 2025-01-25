@@ -10,7 +10,7 @@ carto | fork
 ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/housenrs-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/housenrs-fork.png)
 
 #### Pedestrian roads and areas
-Similarly to builings, I have decided to remove the borders around pedestrian areas and roads. I found the border color on pedestrian roads and areas to be to dark. 
+Similarly to buildings, I have decided to remove the borders around pedestrian areas and roads. I found the border color on pedestrian roads and areas to be to dark. 
 carto | fork
 :----:|:----:|
 ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/pedestrian-carto.png) | ![](https://the-wouter-osm.s3.eu-west-1.amazonaws.com/pedestrian-fork.png)
